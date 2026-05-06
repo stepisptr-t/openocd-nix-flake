@@ -2,7 +2,7 @@
   description = "A Nix flake for the latest OpenOCD build";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.11";
     openocd-src = {
       url = "github:openocd-org/openocd";
       flake = false;
