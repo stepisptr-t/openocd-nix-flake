@@ -1,0 +1,44 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1777954456,
+        "narHash": "sha256-hGdgeU2Nk87RAuZyYjyDjFL6LK7dAZN5RE9+hrDTkDU=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "549bd84d6279f9852cae6225e372cc67fb91a4c1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "openocd-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1777665532,
+        "narHash": "sha256-f5TBWGlgCP+/I5ggIW8daZVqRgnKPqRMO6KR831CoCo=",
+        "owner": "openocd-org",
+        "repo": "openocd",
+        "rev": "4e9b167e1ae5ccb437eb0538440988b3f0ec53cb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "openocd-org",
+        "repo": "openocd",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "openocd-src": "openocd-src"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
